@@ -1,0 +1,15 @@
+numbers=[]
+for i in range(1,11):
+    numbers.append(i)
+print(numbers)
+numbers.insert(0,0)
+print(numbers)
+numbers.sort()
+print(numbers)
+numbers.reverse()
+print(numbers)
+last_number=numbers.pop()
+print(last_number)
+print(numbers.index(5))
+numbers.clear()
+print(len(numbers))
